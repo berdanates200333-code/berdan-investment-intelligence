@@ -1,15 +1,15 @@
 {
  "status": "nicht_gestartet",
- "geprueft_utc": "2026-11-27T08:57:42+00:00",
+ "geprueft_utc": "2026-11-30T09:24:30+00:00",
  "alle_erfuellt": false,
  "bedingungen": {
   "universum_ausreichend": {
-   "ok": true,
-   "detail": "34 zugelassene Handelsinstrumente (Minimum 20)"
+   "ok": false,
+   "detail": "0 zugelassene Handelsinstrumente (Minimum 20)"
   },
   "benchmark_festgeschrieben": {
-   "ok": false,
-   "detail": "Benchmark EUNL.DE; zugelassen: False"
+   "ok": true,
+   "detail": "Benchmark EUNL.DE; zugelassen: True"
   },
   "ausfuehrungszyklus_claude": {
    "ok": false,
