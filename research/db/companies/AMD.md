@@ -1,5 +1,5 @@
 # Advanced Micro Devices, Inc. (AMD)
-Stand 2026-11-29T22:25:35+00:00 · Daten: SEC EDGAR (offiziell), Kurs: Yahoo (inoffiziell)
+Stand 2026-11-30T06:34:04+00:00 · Daten: SEC EDGAR (offiziell), Kurs: Yahoo (inoffiziell)
 
 **SEC-Finanzdaten:** nicht aktualisiert (SEC nicht erreichbar)
 
@@ -16,6 +16,7 @@ _Quelle: Kurzfassung (Claude); Abgleich mit 10-K Item 1 im Profil_
 ## Ereignisse (letzte 30 Tage, ohne Insider-Formulare)
 | Datum | Wichtigkeit | Ereignis | Zuverlässigkeit |
 |---|---|---|---|
+| 2026-11-30 | niedrig | [Why Retail Investors Are Watching AI Infrastructure Stocks For The Inference Shift](https://finance.yahoo.com/technology/ai/articles/why-retail-investors-watching-ai-010749325.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
 | 2026-11-29 | niedrig | [Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Go](https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/?.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-11-29 | niedrig | [Here’s Why This Firm is Short AMD Stock](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSHNhTGk0ZmhKU1NQTDB1dFpNWV9JMkx5dDRfOFN0blBDMXBmMmphWEN6OUhEV2xNMXl0ZEk4LXk5RWRUUVNZZU5rRmNVWWFqVFAzWkNSYVBiSVdEa19ZQW5YdXdySHhib1V6ZG1EN1Q4d0NVX2tZMnlWQ081d0lkYQ?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-11-29 | niedrig | [Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 20](https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/?.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
@@ -40,4 +41,3 @@ _Quelle: Kurzfassung (Claude); Abgleich mit 10-K Item 1 im Profil_
 | 2026-11-28 | niedrig | [Why Is Advanced Micro Devices (AMD) Powering A New U.S. AI Factory?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUhkZFVXNU9PWUdMTmttVFdMUGVpM1d4NjRzdVZmcDVGcDdUMXNmbEpWVDVDT1lfWU1SOHZGRzl4SEczWkNqRHFvSUtmUU8xRE1ISFBGcEwxenktSk5kREdfX3ZaNHlEWElhNGpXYXV1YWxOdkVBSHJITURSSDNhTjJpWnJ6WDNyaThVOU5HQWZMeU9IaV9sbHpR?oc=5) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
 | 2026-11-28 | niedrig | [Intel Is Up 56% in a Year but 59% Off Its June High: Sell, or Load Up?](https://www.tikr.com/blog/intel-is-up-56-in-a-year-but-59-off-its-june-high-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-x974344g&.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-11-28 | niedrig | [AMD Shrugs Off Erste Group Downgrade as Chip Stocks Stage Post-Thanksgiving Rally - ad-hoc](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN0s2VkxfVVF3OEpGMHZSMGZ5Vk5YYTlwcFMzMVM1bVcxWjlKVzB3QWl4a3NSblZRbkF5bE5xVDItSDdXT2tSMTFSTGp5Z0xXVk90dVpVaUNITTFYOEZMTEFPU0F5TnB3MG9pdEppajdFMUJxOERPQmxraHUySXZSNmhDTTE2dy01VDNWRFNBZVExS3RNWUZBN0VPcEFHSHdjYWNRd3BGU3B4UWxKR3lWbGFyenZYeW5MMVpPLUtJRE9YaXhlUktlaHdXanBQbGZadTBSRno4NVhfN3NLTU5ZV2otVVdxSllB?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
-| 2026-11-28 | niedrig | [Marvell Stock Heads Into Tuesday’s Earnings on Pace for Its Worst November Since 2000](https://247wallst.com/investing/2026/11/28/marvell-stock-heads-into-tuesdays-earnings-on-pace-for-its-worst-november-since-2000/?.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
