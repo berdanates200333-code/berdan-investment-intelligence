@@ -239,6 +239,17 @@
     "Pflichtdaten (SPY/Benchmark/EUR-USD) fehlen – kein Handel, nur Protokoll"
    ],
    "zeit": "2026-11-30T09:22:43+00:00"
+  },
+  {
+   "probleme": [],
+   "tage": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30"
+   ],
+   "zeit": "2026-12-01T10:30:15+00:00"
   }
  ],
  "equity": [
@@ -345,6 +356,46 @@
    "daten_ok": true,
    "datum": "2026-11-20",
    "positionen": 0
+  },
+  {
+   "aktiv_eur": 10000.0,
+   "bench_eur": 9845.88,
+   "cash_eur": 10000.0,
+   "daten_ok": true,
+   "datum": "2026-11-23",
+   "positionen": 0
+  },
+  {
+   "aktiv_eur": 10000.0,
+   "bench_eur": 9685.73,
+   "cash_eur": 10000.0,
+   "daten_ok": true,
+   "datum": "2026-11-24",
+   "positionen": 0
+  },
+  {
+   "aktiv_eur": 10000.0,
+   "bench_eur": 9506.7,
+   "cash_eur": 10000.0,
+   "daten_ok": true,
+   "datum": "2026-11-25",
+   "positionen": 0
+  },
+  {
+   "aktiv_eur": 10000.0,
+   "bench_eur": 9888.62,
+   "cash_eur": 10000.0,
+   "daten_ok": true,
+   "datum": "2026-11-27",
+   "positionen": 0
+  },
+  {
+   "aktiv_eur": 10000.0,
+   "bench_eur": 10004.12,
+   "cash_eur": 10000.0,
+   "daten_ok": true,
+   "datum": "2026-11-30",
+   "positionen": 0
   }
  ],
  "failed": [
@@ -356,7 +407,7 @@
   }
  ],
  "kapital_eur": 10000.0,
- "last_date": "2026-11-20",
+ "last_date": "2026-11-30",
  "pause_seit": null,
  "paused": false,
  "peak": 10000.0,
@@ -384,6 +435,14 @@
     "spy_sma100": 759.4
    },
    "datum": "2026-11-20",
+   "grund": "Marktfilter: SPY unter SMA100"
+  },
+  {
+   "daten": {
+    "spy_close": 732.92,
+    "spy_sma100": 758.18
+   },
+   "datum": "2026-11-30",
    "grund": "Marktfilter: SPY unter SMA100"
   }
  ],
