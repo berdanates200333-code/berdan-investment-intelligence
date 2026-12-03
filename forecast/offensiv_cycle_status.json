@@ -1,10 +1,10 @@
 {
- "lauf_utc": "2026-12-01T10:56:30+00:00",
+ "lauf_utc": "2026-12-03T10:22:48+00:00",
  "status": "gestartet",
  "probleme": [],
  "verarbeitet": [
-  "2026-11-27",
-  "2026-11-30"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "positionen": [],
  "pausiert": false,
