@@ -1,23 +1,23 @@
-# Research-Monitor – 03.12.2026 05:05 UTC
+# Research-Monitor – 03.12.2026 21:09 UTC
 Regelbasierte Erfassung (Python). Analysen durch Claude stehen in `research/analyses/`.
 Quellen: offizielle Newsrooms ✓ · Google News/Yahoo RSS ✓ · SEC EDGAR: inaktiv (Kontaktangabe fehlt)
 
 ## Überblick
 | Unternehmen | Kurs | Umsatz TTM | Op. Marge | FCF-Marge | Eingepreistes Wachstum | Neue Ereignisse (hoch/mittel/niedrig) |
 |---|---|---|---|---|---|---|
-| [NVDA](../../research/db/companies/NVDA.md) | 151.72 USD | – | – | – | – | 0/0/67 |
-| [AMD](../../research/db/companies/AMD.md) | 457.75 USD | – | – | – | – | 0/0/23 |
-| [MSFT](../../research/db/companies/MSFT.md) | 476.54 USD | – | – | – | – | 0/1/47 |
+| [NVDA](../../research/db/companies/NVDA.md) | 150.57 USD | – | – | – | – | 0/1/97 |
+| [AMD](../../research/db/companies/AMD.md) | 490.43 USD | – | – | – | – | 0/0/35 |
+| [MSFT](../../research/db/companies/MSFT.md) | 467.11 USD | – | – | – | – | 0/0/61 |
 
 ## Neue wichtige Ereignisse
-- **mittel** MSFT 2026-12-02: [Snowflake lifts annual product revenue forecast, deepens Microsoft partnership](https://news.google.com/rss/articles/CBMioAFBVV95cUxONUQ2WThUUG0zblZMX2ZlT0k4WWFPWHpqMWVWQUNlZXpIVWs3bXZIUW5Mb0NkMF9PYjRPcVV2aENJUGFfV2NXTGljZ0MyZ1NBTThYUnVXVFZTWHdONW1Bc1VVNUpwSGFaem1pakRHbm96TmFFd0pzYnZkczhVYjdjMFJlaGRVLW5DMzIwRkREMHRRR2FkdEw2THBEN0oxMTBL?oc=5) – Sekundärquelle, Stufe A (etabliertes Wirtschaftsmedium); Regel: Schlüsselwörter ['forecast', 'partnership'] in etabliertem Medium
+- **mittel** NVDA 2026-12-03: [Something strange was happening in Nvidia options as CEO Jensen Huang testified before Congress](https://news.google.com/rss/articles/CBMihgFBVV95cUxNY3ExeThXY0s1a3VWSmV4c0huZ3d3RDdqWDBIV0tvU2k0anlMTWJfOWxBSXFvbUVXU1pfMXVkMEpjaE84aEltX0ZvclFYek9SVm1wWTUwR1pFTWdTU0VrTU82ZUhrZ0wxNk5uN3NKOXpzWXV1NzNYakUzaWlRU29qR2ROcnZGd9IBiwFBVV95cUxObS1rektYbEdRNEhuTGtyM1dfSUZXVlkwYWZnVEltY2tneGhTZGFZZnFOZTdHSGx6Q1RJdWFzMjJFZmV6MmFuQWdVb3gzN2NfbHlOelZUN3FnbkNiSGRCd0tYZm9hNnJKcE82ZDJjdU53OHY5S3Y0QU1RcDQwME1SNWhrVXFmc282N3JB?oc=5) – Sekundärquelle, Stufe A (etabliertes Wirtschaftsmedium); Regel: Schlüsselwörter ['ceo'] in etabliertem Medium
 
 ## Zur KI-Analyse vorgemerkt: 0
 
 ## Nachrichtenabruf (Google News RSS, Yahoo Finance RSS)
-- NVDA: 114 abgerufen, 65 neu, 17 Dubletten verworfen
-- AMD: 80 abgerufen, 23 neu, 14 Dubletten verworfen
-- MSFT: 118 abgerufen, 48 neu, 22 Dubletten verworfen
+- NVDA: 116 abgerufen, 96 neu, 16 Dubletten verworfen
+- AMD: 67 abgerufen, 35 neu, 10 Dubletten verworfen
+- MSFT: 119 abgerufen, 61 neu, 20 Dubletten verworfen
 
 ## Datenfehler (dieser Lauf)
-- `sec:alle|kontakt_fehlt`: SEC verlangt einen User-Agent mit echter Kontaktadresse: Repository-Variable SEC_USER_AGENT setzen (z. B. 'Vorname Nachname name@domain.de'). (seit 98 Läufen)
+- `sec:alle|kontakt_fehlt`: SEC verlangt einen User-Agent mit echter Kontaktadresse: Repository-Variable SEC_USER_AGENT setzen (z. B. 'Vorname Nachname name@domain.de'). (seit 99 Läufen)
