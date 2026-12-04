@@ -192,6 +192,13 @@
     "2026-12-02"
    ],
    "zeit": "2026-12-03T09:46:31+00:00"
+  },
+  {
+   "probleme": [],
+   "tage": [
+    "2026-12-03"
+   ],
+   "zeit": "2026-12-04T16:38:25+00:00"
   }
  ],
  "equity": [
@@ -354,6 +361,14 @@
    "daten_ok": true,
    "datum": "2026-12-02",
    "positionen": 0
+  },
+  {
+   "aktiv_eur": 10000.0,
+   "bench_eur": 10006.82,
+   "cash_eur": 10000.0,
+   "daten_ok": true,
+   "datum": "2026-12-03",
+   "positionen": 0
   }
  ],
  "failed": [
@@ -365,7 +380,7 @@
   }
  ],
  "kapital_eur": 10000.0,
- "last_date": "2026-12-02",
+ "last_date": "2026-12-03",
  "pause_seit": null,
  "paused": false,
  "peak": 10000.0,
@@ -521,6 +536,14 @@
     "spy_sma100": 757.92
    },
    "datum": "2026-12-02",
+   "grund": "Marktfilter: SPY unter SMA100"
+  },
+  {
+   "daten": {
+    "spy_close": 739.18,
+    "spy_sma100": 757.79
+   },
+   "datum": "2026-12-03",
    "grund": "Marktfilter: SPY unter SMA100"
   }
  ],

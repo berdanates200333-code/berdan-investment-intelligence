@@ -1,15 +1,14 @@
 {
- "lauf_utc": "2026-12-03T09:46:33+00:00",
+ "lauf_utc": "2026-12-04T16:38:29+00:00",
  "status": "gestartet",
  "modus": "solo",
  "konten": {
   "claude": {
    "verarbeitet": [
-    "2026-12-01",
-    "2026-12-02"
+    "2026-12-03"
    ],
    "positionen": [],
-   "letzter_tag": "2026-12-02",
+   "letzter_tag": "2026-12-03",
    "ausgelassen_heute": [],
    "aktiv_eur": 10000.0
   }
