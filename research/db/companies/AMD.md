@@ -1,5 +1,5 @@
 # Advanced Micro Devices, Inc. (AMD)
-Stand 2026-12-03T21:09:30+00:00 · Daten: SEC EDGAR (offiziell), Kurs: Yahoo (inoffiziell)
+Stand 2026-12-04T05:59:34+00:00 · Daten: SEC EDGAR (offiziell), Kurs: Yahoo (inoffiziell)
 
 **SEC-Finanzdaten:** nicht aktualisiert (SEC nicht erreichbar)
 
@@ -16,6 +16,10 @@ _Quelle: Kurzfassung (Claude); Abgleich mit 10-K Item 1 im Profil_
 ## Ereignisse (letzte 30 Tage, ohne Insider-Formulare)
 | Datum | Wichtigkeit | Ereignis | Zuverlässigkeit |
 |---|---|---|---|
+| 2026-12-04 | niedrig | [AMD Stock Nears $500 as HPE and Waymo Partnerships Expand Growth Opportunities](https://news.google.com/rss/articles/CBMivAFBVV95cUxNekVjYThvOW1KakF6d0s0Ti1yRlJGVjd4VXhwY0hRTzc4eWFyN2pWS25RLWxFcFY0eUFPVGF5dGNyTFdCTTdGVVN2bm9YSloxZDFDb2R5V29TWU04bWtLd29ZamxTSFZIVi0zWnV4cm90OElCaVUwREkwaWdITERTaWh4STg2d1FZcjRzdUotTVE5bTUzbm5ZWlQtb2w4OTJtay1ROU9wUkFkLTA5RFR6UC1ISW1NQXBIM1Z4RA?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
+| 2026-12-03 | niedrig | [Nvidia admits its chips reach China: What that costs shareholders](https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
+| 2026-12-03 | niedrig | [Jensen Huang’s Senate Hearing Shows Nvidia’s Woes Are Far From Over](https://finance.yahoo.com/m/ff5a79e3-4a4a-3fb7-b2f4-6a2d93d21dda/jensen-huang%E2%80%99s-senate-hearing.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
+| 2026-12-03 | niedrig | [Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings](https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
 | 2026-12-03 | niedrig | [Jensen's rough Senate hearing: What it means for Nvidia stock](https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
 | 2026-12-03 | niedrig | [Advanced Micro Devices (NASDAQ:AMD) Climbs 7% as Record Data Center Sales Reach $8.5 Billi](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzBDMUxDMlRlUklTdUtwLUVUYWRyVzNVazZzYkNRWGUtVzRULU54dHVST0VFb3U5N2owZklDQWxpQzVuYzVjOUw5Z3d0WTRvRmlmVldpNmxyYWNUb3lUMS00azdWWTVOdUtvVDdXYUxDd3NfMzZqWkExYlB6YlFxeTd6UlB6Tm1tOG9qeGNmd1I1dEVVMGdvNE4xR1JiR1ZLZjBKSlJ2RVkwZkZOWXlDVFBEenJLV0NYVnFMM1RR?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-12-03 | niedrig | [Advanced Micro Devices (NASDAQ:AMD) Surges 7% as Chipmaker Posts Its Biggest Ever Data Cen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV2pBbi1BLURVR3diWFh3VGJ0ZFdlQlo1clRBY1BPVXJaaHo4RS1CRkhNWUwzcnVKVUt5S3N3UWhPM1JvZVpMWHVvcTd2Ynk1dkFKNWpiUnZNcGxUUEUxRXpmd1gyZWFlT3A4c2p3NUxSTzNCU0xyRVRubnhNNXRmM0NJbmdlbEhXMHljWktSTHJVTk1Ga05OQTRKeVNOTzlDU01GZzJTS2tHREQ1bEZGQ3pQaWw2NHBsRGN4aHhoZ19tOGY3S3YtcTdLX3ZSS3MyR2c?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
@@ -37,7 +41,3 @@ _Quelle: Kurzfassung (Claude); Abgleich mit 10-K Item 1 im Profil_
 | 2026-12-03 | niedrig | [NVIDIA in Focus](https://finance.yahoo.com/economy/articles/nvidia-focus-145500667.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
 | 2026-12-03 | niedrig | [Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock](https://247wallst.com/investing/2026/12/03/metas-google-chip-deals-could-be-bad-news-for-nvidia-stock/?.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-12-03 | niedrig | [Advanced Micro Devices Inc Stock (AMD) Opened Up by 3.44% on Dec 3: Facts Behind the Movem](https://news.google.com/rss/articles/CBMiigFBVV95cUxPajNXX3BQSDNrWXBQSlZMS2VpOV96TmxqUG92Z0hfdzVJU25xY180WXR0QXNMeE9XVlcwYlVoNjI4eE9ZTTlCSEYxVDMxOE9BTWlrcUk5b1JYME5OVF9lcVZjVXFUUWIwcldIbW1EX0Z4RVV6S0dJa2tkRnc0QjU3dkxXSVVDUXcyaFE?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
-| 2026-12-03 | niedrig | [New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill](https://finance.yahoo.com/economy/articles/jobless-claims-fall-1969-levels-143600502.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
-| 2026-12-03 | niedrig | [NVIDIA Falls 3% Ahead of Jensen Huang’s Senate Hearing as Cathie Wood Trims Stake; Broadco](https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/?.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
-| 2026-12-03 | niedrig | [Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down](https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
-| 2026-12-03 | niedrig | [Is Core Scientific Spending Too Much?](https://www.trefis.com/stock/corz/articles/631118/is-core-scientific-spending-too-much/2026-12-03?.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
