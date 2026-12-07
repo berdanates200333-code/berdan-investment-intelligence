@@ -199,6 +199,16 @@
     "2026-12-03"
    ],
    "zeit": "2026-12-04T16:38:25+00:00"
+  },
+  {
+   "probleme": [
+    "EUR/USD: KeyError",
+    "EUR/USD: KeyError",
+    "EUR/USD: KeyError",
+    "EUR/USD: KeyError",
+    "EUR/USD: KeyError"
+   ],
+   "zeit": "2026-12-07T21:20:38+00:00"
   }
  ],
  "equity": [
