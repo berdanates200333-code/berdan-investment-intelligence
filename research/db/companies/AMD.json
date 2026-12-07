@@ -2,7 +2,7 @@
   "ticker": "AMD",
   "name": "Advanced Micro Devices, Inc.",
   "cik": 2488,
-  "stand_utc": "2026-12-07T02:51:32+00:00",
+  "stand_utc": "2026-12-07T17:04:21+00:00",
   "geschaeftsmodell": {
     "text": "Entwickelt CPUs (EPYC, Ryzen), GPUs/KI-Beschleuniger (Instinct, Radeon), FPGAs/adaptive SoCs (ehemals Xilinx) und Semi-Custom-Chips (z. B. Spielkonsolen). Fertigung überwiegend extern (fabless).",
     "quelle": "Kurzfassung (Claude); Abgleich mit 10-K Item 1 im Profil"
@@ -15,9 +15,9 @@
   },
   "sec_daten_status": "nicht aktualisiert (SEC nicht erreichbar)",
   "kurs": {
-    "kurs": 451.1400146484375,
-    "vortag": 490.42999267578125,
-    "datum": "2026-12-04",
+    "kurs": 426.047607421875,
+    "vortag": 451.1400146484375,
+    "datum": "2026-12-07",
     "waehrung": "USD",
     "quelle": "Yahoo Finance (inoffiziell, verzögert, ohne Zweitquelle)"
   },
