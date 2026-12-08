@@ -7,8 +7,8 @@
         "WORLD": {
           "stueck": 76.81090189132247,
           "einstand": 129.92999267578125,
-          "letzter_kurs": 130.52000427246094,
-          "kurs_datum": "2026-12-02"
+          "letzter_kurs": 129.67999267578125,
+          "kurs_datum": "2026-12-04"
         }
       },
       "history": [
@@ -107,23 +107,21 @@
         {
           "datum": "2026-12-02",
           "wert": 10025.36
+        },
+        {
+          "datum": "2026-12-06",
+          "wert": 9960.84
         }
       ]
     },
     "TREND": {
-      "cash": 2019.6991136452452,
+      "cash": 2708.4973256727503,
       "positions": {
-        "BTC": {
-          "stueck": 0.014186989118486246,
-          "einstand": 70136.4375,
-          "letzter_kurs": 54288.7109375,
-          "kurs_datum": "2026-12-02"
-        },
         "WORLD": {
           "stueck": 53.616320655370636,
           "einstand": 129.92999267578125,
-          "letzter_kurs": 130.52000427246094,
-          "kurs_datum": "2026-12-02"
+          "letzter_kurs": 129.67999267578125,
+          "kurs_datum": "2026-12-04"
         }
       },
       "history": [
@@ -222,20 +220,15 @@
         {
           "datum": "2026-12-02",
           "wert": 9787.89
+        },
+        {
+          "datum": "2026-12-06",
+          "wert": 9661.46
         }
       ]
     }
   },
-  "pending": [
-    {
-      "signal_id": "FT1-TREND-BTC-2026-11",
-      "portfolio": "TREND",
-      "asset": "BTC",
-      "aktion": "VERKAUF",
-      "zielgewicht": 0.1,
-      "erstellt": "2026-12-02T14:38:28+00:00"
-    }
-  ],
+  "pending": [],
   "signals_done": [
     "BENCH:WORLD:init",
     "TREND:WORLD:2026-09",
