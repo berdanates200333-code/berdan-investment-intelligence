@@ -1,6 +1,6 @@
 {
  "status": "nicht_gestartet",
- "geprueft_utc": "2026-12-07T21:22:40+00:00",
+ "geprueft_utc": "2026-12-08T20:02:12+00:00",
  "alle_erfuellt": false,
  "bedingungen": {
   "universum_ausreichend": {
@@ -13,7 +13,7 @@
   },
   "ausfuehrungszyklus_claude": {
    "ok": false,
-   "detail": "0 simulierte Käufe, 1 dokumentierte Benchmark-Käufe, 21 verarbeitete Handelstage (Minimum 2)"
+   "detail": "0 simulierte Käufe, 1 dokumentierte Benchmark-Käufe, 22 verarbeitete Handelstage (Minimum 2)"
   },
   "automatik_claude": {
    "ok": false,
@@ -25,7 +25,7 @@
   },
   "ausfuehrungszyklus_chatgpt": {
    "ok": false,
-   "detail": "0 simulierte Käufe, 1 dokumentierte Benchmark-Käufe, 21 verarbeitete Handelstage (Minimum 2)"
+   "detail": "0 simulierte Käufe, 1 dokumentierte Benchmark-Käufe, 22 verarbeitete Handelstage (Minimum 2)"
   },
   "automatik_chatgpt": {
    "ok": false,
@@ -37,7 +37,7 @@
   },
   "identische_eingabedaten": {
    "ok": true,
-   "detail": "21 gemeinsame Tage; Daten-Prüfsummen identisch"
+   "detail": "22 gemeinsame Tage; Daten-Prüfsummen identisch"
   },
   "kein_echtgeld": {
    "ok": true,
