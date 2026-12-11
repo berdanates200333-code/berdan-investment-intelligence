@@ -1,9 +1,9 @@
 {
- "erstellt_utc": "2026-12-09T23:00:40+00:00",
+ "erstellt_utc": "2026-12-11T01:00:40+00:00",
  "hinweis": "Schlusskurse sind split-bereinigt, ohne Dividenden; Stufe A = Zweitquelle bestätigt.",
  "instrumente": {},
  "eur_usd": {
-  "datum": "2026-12-09",
-  "usd_je_eur": 1.088
+  "datum": "2026-12-10",
+  "usd_je_eur": 1.0855
  }
 }

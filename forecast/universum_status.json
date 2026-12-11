@@ -1,790 +1,617 @@
 {
- "geprueft_utc": "2026-12-09T23:00:40.250206+00:00",
+ "geprueft_utc": "2026-12-11T01:00:40.048284+00:00",
  "universum_version": "U1",
  "instrumente": {
   "SPY": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 41690.5,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 41714.0,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "QQQ": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 35243.8,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 35277.7,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "IWM": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 6767.0,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 6769.8,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "GLD": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 3837.4,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 3840.2,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "AAPL": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 14492.0,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 14511.8,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "MSFT": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 13348.2,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 13368.9,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "NVDA": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 55808.7,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 55912.1,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "AMZN": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 11032.3,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 11042.2,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "GOOGL": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 10389.1,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 10408.8,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "META": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 9125.4,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 9133.0,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "AVGO": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 9882.4,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 9937.2,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "TSLA": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 13432.8,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 13445.8,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "LLY": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 4072.6,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 4074.8,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "JPM": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 2223.1,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 2223.2,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "V": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 2698.6,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 2698.7,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "MA": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1798.1,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1798.2,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "UNH": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
    "dollarvolumen_20t_mio": 2786.3,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "XOM": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 2207.1,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 2207.5,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "COST": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 2740.1,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 2744.7,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "WMT": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 3023.7,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 3024.0,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "HD": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1723.6,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1725.2,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "PG": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1529.5,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1529.7,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "NFLX": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 2201.9,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 2202.2,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "ORCL": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 3287.5,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 3297.0,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "AMD": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 18625.5,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 18634.6,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "CRM": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1665.0,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1667.0,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "ADBE": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 971.2,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 979.2,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "KO": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1939.5,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1943.4,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "PEP": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1221.7,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1222.7,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "MRK": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1547.9,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1548.0,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "ABBV": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1596.6,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1596.7,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "CAT": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1881.4,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1882.8,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "GE": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 1277.9,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "dollarvolumen_20t_mio": 1278.8,
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "TMO": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
    "dollarvolumen_20t_mio": 1261.0,
-   "zweitquelle": "Nasdaq",
-   "gruende": []
+   "zweitquelle": null,
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "EUNL.DE": {
    "zugelassen": false,
    "stufe": "C_unzulaessig",
-   "letzter_balken": "2026-12-08",
-   "dollarvolumen_20t_mio": 50.7,
+   "letzter_balken": "2026-12-09",
+   "dollarvolumen_20t_mio": 50.3,
    "zweitquelle": null,
    "gruende": [
-    "veraltet: letzter Balken 2026-12-08, erwartet 2026-12-09"
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
    ]
   },
   "URTH": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
    "dollarvolumen_20t_mio": 366.1,
    "zweitquelle": null,
-   "gruende": []
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "ACWI": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
-   "dollarvolumen_20t_mio": 512.9,
+   "dollarvolumen_20t_mio": 513.1,
    "zweitquelle": null,
-   "gruende": []
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   },
   "VT": {
    "zugelassen": false,
-   "stufe": "B_einquellig",
+   "stufe": "C_unzulaessig",
    "letzter_balken": "2026-12-09",
    "dollarvolumen_20t_mio": 478.3,
    "zweitquelle": null,
-   "gruende": []
+   "gruende": [
+    "veraltet: letzter Balken 2026-12-09, erwartet 2026-12-10"
+   ]
   }
  },
- "probleme": [
-  "URTH: Zweitquelle Nasdaq nicht nutzbar (TypeError)",
-  "URTH: Zweitquelle Stooq nicht nutzbar (ValueError)",
-  "ACWI: Zweitquelle Nasdaq nicht nutzbar (TypeError)",
-  "ACWI: Zweitquelle Stooq nicht nutzbar (ValueError)",
-  "VT: Zweitquelle Nasdaq nicht nutzbar (TypeError)",
-  "VT: Zweitquelle Stooq nicht nutzbar (ValueError)"
- ],
+ "probleme": [],
  "abrufe": [
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY",
    "status": 200,
-   "sha256": "4c35885434132d6ee21bbebb902cfb4edf05bc6a3a9100ce51b142d1b07aed1b",
-   "abgerufen_utc": "2026-12-09T23:00:40+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/SPY/historical",
-   "status": 200,
-   "sha256": "f420c836791c059c5dcdc59471be21f147b7a0d11aba9e400aaee88b1b707f49",
-   "abgerufen_utc": "2026-12-09T23:00:43+00:00"
+   "sha256": "8632609bde52a17c59c0f603e45b9e87ec90334f91e90f226e599eeb97c7f795",
+   "abgerufen_utc": "2026-12-11T01:00:40+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ",
    "status": 200,
-   "sha256": "f362fa05bc5c5983fd8df55c7970be96c667c656d8fda1f1e4afd58902ddc960",
-   "abgerufen_utc": "2026-12-09T23:00:43+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/QQQ/historical",
-   "status": 200,
-   "sha256": "e1609c53241f229369341af0a1e3b3175ed5aeee2b99e79b82ef1989c298b596",
-   "abgerufen_utc": "2026-12-09T23:00:44+00:00"
+   "sha256": "4643f2c3d9b5e65d2982da59177ab149a5dad341e35564d50efa4f45be82d07a",
+   "abgerufen_utc": "2026-12-11T01:00:40+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM",
    "status": 200,
-   "sha256": "adc8061de4626ca65739fdb1a80fc31be88b576f4b7aae78db3d59a36c52e451",
-   "abgerufen_utc": "2026-12-09T23:00:45+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/IWM/historical",
-   "status": 200,
-   "sha256": "e9428465b7e761c026d95f7b60763a27aa0d8ed79a3029ca2495cf2c9eb2e364",
-   "abgerufen_utc": "2026-12-09T23:00:46+00:00"
+   "sha256": "ff866d3c80263edb79bda698674f6b212f0f4aa62012de9833642015302bb462",
+   "abgerufen_utc": "2026-12-11T01:00:40+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD",
    "status": 200,
-   "sha256": "4a5eebe0921e26a477bd4de69908360c74d852e87f0e053864292238c377bbb9",
-   "abgerufen_utc": "2026-12-09T23:00:47+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/GLD/historical",
-   "status": 200,
-   "sha256": "d9f4bcd30cd623ef6b04e4335b06024c7f8e378ccc0843a1d9d4aab2874c1fc0",
-   "abgerufen_utc": "2026-12-09T23:00:50+00:00"
+   "sha256": "5637b5eb47a9656abb26692d033581320cc6f943b2974eab6e88c35139d97b0b",
+   "abgerufen_utc": "2026-12-11T01:00:40+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL",
    "status": 200,
-   "sha256": "ec67ddaec4e4e06bbd97f2b48289e67d45671211e9c5246a33ba641c2732c6bf",
-   "abgerufen_utc": "2026-12-09T23:00:50+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/AAPL/historical",
-   "status": 200,
-   "sha256": "2db65b018dcce42907d7bd29b8f78ec4e4abc6cd9d22d028da7ab5fbaf6a1d4d",
-   "abgerufen_utc": "2026-12-09T23:00:53+00:00"
+   "sha256": "53079c9c4dc619028299fb55a58f5cc9697aa0cdb1688c9bb7fe7b58a36a5caa",
+   "abgerufen_utc": "2026-12-11T01:00:41+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT",
    "status": 200,
-   "sha256": "edf88a3f8a0be16b533ea986b108a413e18010cb1b2e0d2a89ac4c2583148f3d",
-   "abgerufen_utc": "2026-12-09T23:00:53+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/MSFT/historical",
-   "status": 200,
-   "sha256": "9a88201fef65950c854de2c1b5ee65a374cd8a6dc164e68cb74a94b31b60a441",
-   "abgerufen_utc": "2026-12-09T23:00:57+00:00"
+   "sha256": "027df9a47f9dd3c626c7362bde2e915c23fef8e35af21b466eca8e59a9bbbdfb",
+   "abgerufen_utc": "2026-12-11T01:00:41+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA",
    "status": 200,
-   "sha256": "2b2675c90469a84afcf99f7ca233dec75aee352f4211c03bc0aa15d57abe16a9",
-   "abgerufen_utc": "2026-12-09T23:00:57+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/NVDA/historical",
-   "status": 200,
-   "sha256": "fe17ef51bec3eb3e24067615a4c73b0a518f4a3d2c5c91305bcefbb416e6466a",
-   "abgerufen_utc": "2026-12-09T23:01:00+00:00"
+   "sha256": "04b4cd96ab0f4d55e39051fed6ced77b37734b1e30b76c01591f766808f68129",
+   "abgerufen_utc": "2026-12-11T01:00:41+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN",
    "status": 200,
-   "sha256": "bbcdb7ed04a3d0522c2e478c74059c56335288372138cbcbf91c3bea153d644e",
-   "abgerufen_utc": "2026-12-09T23:01:00+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/AMZN/historical",
-   "status": 200,
-   "sha256": "7834339b11f6c8122542d7ef2f78a7fcdd7e4babccd2ee27f630dbc2ae0c7772",
-   "abgerufen_utc": "2026-12-09T23:01:01+00:00"
+   "sha256": "63cee07f0a512f0e333ca19617d31f1c8290047d125eaaa82d072c8ce6b560c3",
+   "abgerufen_utc": "2026-12-11T01:00:41+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL",
    "status": 200,
-   "sha256": "613c6eecf63f9c4b2cbe8f4b01b65cc17800fc6bd9d0d26aca46fe6e79e5c733",
-   "abgerufen_utc": "2026-12-09T23:01:01+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/GOOGL/historical",
-   "status": 200,
-   "sha256": "38fc1319378332b8f9f640a15d5b2991995286fd2f080100d4a4885296e4a439",
-   "abgerufen_utc": "2026-12-09T23:01:04+00:00"
+   "sha256": "4e4089f7f900555a2985c3c90fb9af770b18471dfca7e27176144aeb443aa281",
+   "abgerufen_utc": "2026-12-11T01:00:41+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/META",
    "status": 200,
-   "sha256": "2ac2eee298ff099101f2cd5105fcb51d6ea8cb25a3b3c5dd01c15c414b72cf1c",
-   "abgerufen_utc": "2026-12-09T23:01:04+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/META/historical",
-   "status": 200,
-   "sha256": "72b5e95b1bf7959ddfa34b1b4262abd9b6ff281d7dc80fefb2fbdac9ff123129",
-   "abgerufen_utc": "2026-12-09T23:01:06+00:00"
+   "sha256": "9e3941a0772ef806f3428272335f8ab5508b8a47402e13537108e465803a3621",
+   "abgerufen_utc": "2026-12-11T01:00:42+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO",
    "status": 200,
-   "sha256": "684a3b224ec2e57a66f02b3d43876a67cf50552a8792fc3d96aefc7be1a292df",
-   "abgerufen_utc": "2026-12-09T23:01:06+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/AVGO/historical",
-   "status": 200,
-   "sha256": "4479eb8dd5aef300d5d7089807d4fc03afa5328598df6824f222cdd355229c83",
-   "abgerufen_utc": "2026-12-09T23:01:07+00:00"
+   "sha256": "717a7608db6513513f356051d9adce2471ed5e8f21c039ef83f15f4570949105",
+   "abgerufen_utc": "2026-12-11T01:00:42+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA",
    "status": 200,
-   "sha256": "fd85d84d94fe1a8c5c9ed52bfd95ab3d54c82190c455f02c7eaf69d6ffc4bdd6",
-   "abgerufen_utc": "2026-12-09T23:01:07+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/TSLA/historical",
-   "status": 200,
-   "sha256": "eadba178cc569ef9d4ec041ccd671e46529890e950d410e0687877e9a049eea5",
-   "abgerufen_utc": "2026-12-09T23:01:08+00:00"
+   "sha256": "49bb052d64110e6ffe45872a586147596b63daa02fa7adc96bf9d622e0f089c4",
+   "abgerufen_utc": "2026-12-11T01:00:42+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/LLY",
    "status": 200,
-   "sha256": "b6222b36fcf12aab2518221d358b1444df337b9eefed83e69dc1f518cfc25d2d",
-   "abgerufen_utc": "2026-12-09T23:01:08+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/LLY/historical",
-   "status": 200,
-   "sha256": "e3cce625e6b79ce763f16c35e0d224826352d71dd1ff878db556474f44597168",
-   "abgerufen_utc": "2026-12-09T23:01:09+00:00"
+   "sha256": "41b0643ec0b42a5375c9bc7038fab29241fa3e56c47310b8b6eadec6217eb427",
+   "abgerufen_utc": "2026-12-11T01:00:42+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPM",
    "status": 200,
-   "sha256": "07135fef53da69269a4a6df8124e779193cd025cf997b9ebb23f12ad079791dd",
-   "abgerufen_utc": "2026-12-09T23:01:10+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/JPM/historical",
-   "status": 200,
-   "sha256": "e316f8b0f54a91ceceaec7495e84b9307a25152516b35ddaf5f382d525fab4b7",
-   "abgerufen_utc": "2026-12-09T23:01:13+00:00"
+   "sha256": "e704795a18fda842fe95fe212b245a5d4c94f8e75c29e3887cd77a9eac553b25",
+   "abgerufen_utc": "2026-12-11T01:00:42+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/V",
    "status": 200,
-   "sha256": "33c5d0b5a4aa2880b087d03824388b0385dc2e78da39d09fcaa82bc8635fc07f",
-   "abgerufen_utc": "2026-12-09T23:01:13+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/V/historical",
-   "status": 200,
-   "sha256": "fff51822005111236551703b8695640fc0687875cfc520a96132f21a302f00b1",
-   "abgerufen_utc": "2026-12-09T23:01:14+00:00"
+   "sha256": "4a3272b36d1f0018c54994a4c5da7956be1668e41a11c8378f65de726c88b4a5",
+   "abgerufen_utc": "2026-12-11T01:00:43+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/MA",
    "status": 200,
-   "sha256": "cfad82a3d64fc547d3271aebf798bac4d261d688d5effbdb8c4b712f6f5c0424",
-   "abgerufen_utc": "2026-12-09T23:01:14+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/MA/historical",
-   "status": 200,
-   "sha256": "31c907e97db743dd8892b8d22a6bd679fe3a4c9dd653364896e0d7207c99c25a",
-   "abgerufen_utc": "2026-12-09T23:01:15+00:00"
+   "sha256": "40caa35d14c46bc66b36f622e4730b9af48d02f309cd53a7ed573e0933fcda44",
+   "abgerufen_utc": "2026-12-11T01:00:43+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/UNH",
    "status": 200,
-   "sha256": "2bd3267f8e5446e38d0a3ee001b2825ef828fa3d77e451c4a1d2db4758d12fa5",
-   "abgerufen_utc": "2026-12-09T23:01:16+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/UNH/historical",
-   "status": 200,
-   "sha256": "d1da883819cd71228f7de91c18858e1356572870ec8acc3d10e37202fef5a6ea",
-   "abgerufen_utc": "2026-12-09T23:01:19+00:00"
+   "sha256": "3b25e34c3fd5f45f9a3a3b3d7034a38758a5c99d3d1e10e0d0c7bc195e36c4ec",
+   "abgerufen_utc": "2026-12-11T01:00:43+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/XOM",
    "status": 200,
-   "sha256": "650259c9a23595644009bb55717128bfae8b5e99660e3348f6b2a504b928c60c",
-   "abgerufen_utc": "2026-12-09T23:01:20+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/XOM/historical",
-   "status": 200,
-   "sha256": "a2a42097ab8a2548815a4f9dc4e53af836e6470b1f54c4b780e98cf73ecf319e",
-   "abgerufen_utc": "2026-12-09T23:01:22+00:00"
+   "sha256": "0c1cfef5e8a66ce8c49246a30f829ee7565de133313c0585e72d67e22d4151ab",
+   "abgerufen_utc": "2026-12-11T01:00:43+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/COST",
    "status": 200,
-   "sha256": "29b56a554792c0e845ef508eb54f774941d6af8d64980bbd04fcec1a26ac30ec",
-   "abgerufen_utc": "2026-12-09T23:01:22+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/COST/historical",
-   "status": 200,
-   "sha256": "88d284d31b19675e0ab6dcee0bee4774a4e825dc614d7e77c7f005754dfd03f2",
-   "abgerufen_utc": "2026-12-09T23:01:26+00:00"
+   "sha256": "66978e33aab2bd4fe6afa1b31c69519898004c1698e06a3e11d507ac424e79d2",
+   "abgerufen_utc": "2026-12-11T01:00:43+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/WMT",
    "status": 200,
-   "sha256": "44b529b0797f4af3fe25e3c5b78aa4563f44cac963994c828fc867f2755185da",
-   "abgerufen_utc": "2026-12-09T23:01:26+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/WMT/historical",
-   "status": 200,
-   "sha256": "f4a530e1f7c65727d20de0056672050c748c8232c502b6c422ade96714a94a6d",
-   "abgerufen_utc": "2026-12-09T23:01:27+00:00"
+   "sha256": "46b0130bd41cfa659111efb63e853c7d6a2a44b2f37d66e82010e8c7c60c1f05",
+   "abgerufen_utc": "2026-12-11T01:00:44+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/HD",
    "status": 200,
-   "sha256": "a99950a5b525668d89a0d8f820c7b7d56b409975cc27da7f20458dffa67cbf53",
-   "abgerufen_utc": "2026-12-09T23:01:27+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/HD/historical",
-   "status": 200,
-   "sha256": "7f6717599b978d7a1129315c86357c443af4dda0f8d1a481a53cf604fffc57cc",
-   "abgerufen_utc": "2026-12-09T23:01:29+00:00"
+   "sha256": "43551dd310b957f4b7fcb2c2c8866250367fd2b4a04319c15c8c8cd6ba90a731",
+   "abgerufen_utc": "2026-12-11T01:00:44+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/PG",
    "status": 200,
-   "sha256": "8547c49f69fd9b58b81604af6b553fc638c86e0cc3ac06535e633c18955955ec",
-   "abgerufen_utc": "2026-12-09T23:01:29+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/PG/historical",
-   "status": 200,
-   "sha256": "354b33173319554d25503c4d5a11f8caa1d4a89349dab7c9f703eef25f099587",
-   "abgerufen_utc": "2026-12-09T23:01:31+00:00"
+   "sha256": "ce614bcbb75a7af29506a8e03985558f73c75d822cbb0226ccb04b2fb85627fb",
+   "abgerufen_utc": "2026-12-11T01:00:44+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NFLX",
    "status": 200,
-   "sha256": "985bd5e6370e05a91e0d908f8d924483ecc925f9a97a622425c87f66a2c75ef0",
-   "abgerufen_utc": "2026-12-09T23:01:31+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/NFLX/historical",
-   "status": 200,
-   "sha256": "676b7e7df7d1894c276f98472b149032334bda0e2f1cb8b516feef93722f624b",
-   "abgerufen_utc": "2026-12-09T23:01:33+00:00"
+   "sha256": "08ab421b7b129fddae6f95fd4b385a666d364013410931f64d56110d606c3fc1",
+   "abgerufen_utc": "2026-12-11T01:00:44+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL",
    "status": 200,
-   "sha256": "c11b1bb5e948f23dfef63932af4d297005f87f2698fd6c0bfee6bc9d0060f3c1",
-   "abgerufen_utc": "2026-12-09T23:01:34+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/ORCL/historical",
-   "status": 200,
-   "sha256": "691e6bc51b3e25561a0048749fbdb7de976736139867e14428da10fbc2b64a6f",
-   "abgerufen_utc": "2026-12-09T23:01:37+00:00"
+   "sha256": "bbb1bd9b8914f9b314bbfaae89b3a157f5fc99c18ef4b958fa8b6143f8f2be83",
+   "abgerufen_utc": "2026-12-11T01:00:44+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD",
    "status": 200,
-   "sha256": "81649cce2f51ecbc96d8d99184a88fe8c4553910eefef26be488f0b94a218067",
-   "abgerufen_utc": "2026-12-09T23:01:37+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/AMD/historical",
-   "status": 200,
-   "sha256": "582abb1557d9d89a295e7e9100283f7c3a1f219742da46377de3c1fd1d323fa2",
-   "abgerufen_utc": "2026-12-09T23:01:38+00:00"
+   "sha256": "bf1bbe48725a1aecb2d71d4400524bd966c826371ae06d11ac13f72a35954366",
+   "abgerufen_utc": "2026-12-11T01:00:45+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CRM",
    "status": 200,
-   "sha256": "455c5c59f161f699f2c777e0428fc95a8c9b938ea6acf4d491703ae21f513ee0",
-   "abgerufen_utc": "2026-12-09T23:01:39+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/CRM/historical",
-   "status": 200,
-   "sha256": "3f837478b8b586c3f81000fb2ca8605db244ca970cc324b63843db31ca0531d0",
-   "abgerufen_utc": "2026-12-09T23:01:41+00:00"
+   "sha256": "15fee9899f0ce24d2bacf472016c7fd33a3cf43e713877c01462bdd4ce075efa",
+   "abgerufen_utc": "2026-12-11T01:00:45+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ADBE",
    "status": 200,
-   "sha256": "03c53df3791ad14855d88da9b2230ea530fdd77ab6c174e1050d28735f0229b9",
-   "abgerufen_utc": "2026-12-09T23:01:41+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/ADBE/historical",
-   "status": 200,
-   "sha256": "cd3904001c38cca921af9659891c4898f98efbece0ecdee529c5e0771a033c23",
-   "abgerufen_utc": "2026-12-09T23:01:44+00:00"
+   "sha256": "517df2c8e6f7c3e9c9269ecf6ab6dad800486dd2cc72f564479938d3b54e2ef1",
+   "abgerufen_utc": "2026-12-11T01:00:45+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/KO",
    "status": 200,
-   "sha256": "b014b88ac524caa11b9f95deae5c34d950cec613295bffb6d9d86a058fd25e9e",
-   "abgerufen_utc": "2026-12-09T23:01:44+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/KO/historical",
-   "status": 200,
-   "sha256": "e249001472276783221b82728bbe64b919ac7d3e9b579e861ea4ddfb4c9ea163",
-   "abgerufen_utc": "2026-12-09T23:01:46+00:00"
+   "sha256": "378be002c454e4c631861ce426d41639a89dc724e7fe4707f29c3fd3d67715f6",
+   "abgerufen_utc": "2026-12-11T01:00:45+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/PEP",
    "status": 200,
-   "sha256": "890ab6b1bd46d1b397d7b2da28af0733db227b474c12598f871dc2e38a1204c4",
-   "abgerufen_utc": "2026-12-09T23:01:46+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/PEP/historical",
-   "status": 200,
-   "sha256": "7509a0156d7c9ceb8fdfd567f3032dfcfd5adf94e649e8c30076a160dc7a933c",
-   "abgerufen_utc": "2026-12-09T23:01:48+00:00"
+   "sha256": "19cb3c42ca6054db6e761e69b6915d6b08ba343cfa14f3b7366be62e41428027",
+   "abgerufen_utc": "2026-12-11T01:00:45+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/MRK",
    "status": 200,
-   "sha256": "70d4355d02171de7b7bcc551d936064b09c762928e7a4367ecbc0dc83f6d946b",
-   "abgerufen_utc": "2026-12-09T23:01:49+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/MRK/historical",
-   "status": 200,
-   "sha256": "c54839e2c8368187fc59310202b6f45d955ad467f61f190746924d5b2ac33c46",
-   "abgerufen_utc": "2026-12-09T23:01:52+00:00"
+   "sha256": "3b30e675ca3bb029449b4091d6ebf1f2d5d8b25d18aabd739e9818c891370579",
+   "abgerufen_utc": "2026-12-11T01:00:46+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ABBV",
    "status": 200,
-   "sha256": "e50dbdc712e632185a8cfd61c376ffb0d43e147c1125ba2ce6216c406ba7bc3f",
-   "abgerufen_utc": "2026-12-09T23:01:52+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/ABBV/historical",
-   "status": 200,
-   "sha256": "ea0caa14619bd6b385d0765225f5f48644fdf802280e8a4ccab45ecfbac5a9e3",
-   "abgerufen_utc": "2026-12-09T23:01:55+00:00"
+   "sha256": "bef7bbf2931575f8840a1378edda2848e695318a2c325d94266dec0bf65e5c3b",
+   "abgerufen_utc": "2026-12-11T01:00:46+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CAT",
    "status": 200,
-   "sha256": "2a07b5c3226cd9ee38f29ebce23c8a0b4ed9a1718c7e1ee903340df85f6ae27f",
-   "abgerufen_utc": "2026-12-09T23:01:55+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/CAT/historical",
-   "status": 200,
-   "sha256": "8f618968702b39bf05df63c14417d29ec172ef5c7cb48cbc94c11ce92d64ba6b",
-   "abgerufen_utc": "2026-12-09T23:01:57+00:00"
+   "sha256": "ad3929ac3d5c4db9a15863254147a163ac3ccd90063555bcb0d61d77662e6e0f",
+   "abgerufen_utc": "2026-12-11T01:00:46+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GE",
    "status": 200,
-   "sha256": "a5aaa5b689ec8df8739decc0a59d859029355068fd6558e1773faf8394fe4511",
-   "abgerufen_utc": "2026-12-09T23:01:59+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/GE/historical",
-   "status": 200,
-   "sha256": "98fce3d69cb5e88eaf79d35d22f8bc360c346bfff9f3b32cc0e2c657d8301f78",
-   "abgerufen_utc": "2026-12-09T23:02:01+00:00"
+   "sha256": "8ec435091fa5cbf2051bb54cdc99c8ef9e09746bd5d3eed038be33bf79c78bdb",
+   "abgerufen_utc": "2026-12-11T01:00:46+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TMO",
    "status": 200,
-   "sha256": "0340fd7c2383f11170ae0a0394817f470d2c448883313506f0ac3e122c140b14",
-   "abgerufen_utc": "2026-12-09T23:02:01+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/TMO/historical",
-   "status": 200,
-   "sha256": "0ea61ab911c1bc11908647737fd3e44f8c01dfd77f0787b867306d7908215430",
-   "abgerufen_utc": "2026-12-09T23:02:04+00:00"
+   "sha256": "8db474fe1947056372ffa6abef355c13c95d5f83c4b7b92538f90b00fb83c9ca",
+   "abgerufen_utc": "2026-12-11T01:00:46+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/EUNL.DE",
    "status": 200,
-   "sha256": "9a400279f13e2d0ba2a8b6bd3f484a4f619b78564025f572c9f5b561087d8a29",
-   "abgerufen_utc": "2026-12-09T23:02:04+00:00"
+   "sha256": "2c3a93b40f8aa1a47bddfc718f57fcde036e757b57ade01914e3b1491c426275",
+   "abgerufen_utc": "2026-12-11T01:00:47+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/URTH",
    "status": 200,
-   "sha256": "c73a9facfaf3a4a874276b0ff8abb773cb14af1a971ada30c2173fa55edfcb38",
-   "abgerufen_utc": "2026-12-09T23:02:04+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/URTH/historical",
-   "status": 200,
-   "sha256": "cbe508b6af79789851ca0053cc7e528bbb2e5a443696388c74b51577a052136f",
-   "abgerufen_utc": "2026-12-09T23:02:07+00:00"
-  },
-  {
-   "url": "https://stooq.com/q/d/l/",
-   "status": 200,
-   "sha256": "630533a25ed4f57ea30f186cd75b3495c3445fcaaabf6d09135cea6135ffc8cf",
-   "abgerufen_utc": "2026-12-09T23:02:07+00:00"
+   "sha256": "dd35f8f0e39720a2e05bae3f952115887835a1655dcc2749a9b659eb51e81bc5",
+   "abgerufen_utc": "2026-12-11T01:00:47+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ACWI",
    "status": 200,
-   "sha256": "033b636ac92d789b1afaaf6f12c775cb1fdc0ef48eea164f3a945d1cb8bd26ae",
-   "abgerufen_utc": "2026-12-09T23:02:07+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/ACWI/historical",
-   "status": 200,
-   "sha256": "cbe508b6af79789851ca0053cc7e528bbb2e5a443696388c74b51577a052136f",
-   "abgerufen_utc": "2026-12-09T23:02:10+00:00"
-  },
-  {
-   "url": "https://stooq.com/q/d/l/",
-   "status": 200,
-   "sha256": "66a7d61958ad7d9778233986cf1f9801fd499294f1f73d8b08877dee57e40187",
-   "abgerufen_utc": "2026-12-09T23:02:11+00:00"
+   "sha256": "e9cbf7b04251cd1e85e36ff78fe3deb3cc465a72d951e811387f62c17b3a6873",
+   "abgerufen_utc": "2026-12-11T01:00:47+00:00"
   },
   {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/VT",
    "status": 200,
-   "sha256": "e17736669a06b27708ef5b9e89a8f7bbccc76715b8c2e0ce920c2553220bac8b",
-   "abgerufen_utc": "2026-12-09T23:02:11+00:00"
-  },
-  {
-   "url": "https://api.nasdaq.com/api/quote/VT/historical",
-   "status": 200,
-   "sha256": "cbe508b6af79789851ca0053cc7e528bbb2e5a443696388c74b51577a052136f",
-   "abgerufen_utc": "2026-12-09T23:02:14+00:00"
-  },
-  {
-   "url": "https://stooq.com/q/d/l/",
-   "status": 200,
-   "sha256": "af2fca898847c2a39a8192e91c36bf7aeb9a5572e3524dd4482cd87558c1a7e5",
-   "abgerufen_utc": "2026-12-09T23:02:15+00:00"
+   "sha256": "ccefcf420945310e161d3be755d6a744dda6a232b3881265fba9b989bcf91396",
+   "abgerufen_utc": "2026-12-11T01:00:47+00:00"
   }
  ]
 }
