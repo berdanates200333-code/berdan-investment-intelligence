@@ -236,6 +236,16 @@
     "Pflichtdaten (SPY/Benchmark/EUR-USD) fehlen – kein Handel, nur Protokoll"
    ],
    "zeit": "2026-12-11T01:00:51+00:00"
+  },
+  {
+   "probleme": [
+    "SPY: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-10, erwartet 2026-12-11)",
+    "SPY: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-10, erwartet 2026-12-11)",
+    "SPY: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-10, erwartet 2026-12-11)",
+    "SPY: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-10, erwartet 2026-12-11)",
+    "Pflichtdaten (SPY/Benchmark/EUR-USD) fehlen – kein Handel, nur Protokoll"
+   ],
+   "zeit": "2026-12-12T01:04:37+00:00"
   }
  ],
  "equity": [
