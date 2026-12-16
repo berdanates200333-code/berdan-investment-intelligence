@@ -440,6 +440,48 @@
     "Pflichtdaten (SPY/Benchmark/EUR-USD) fehlen – kein Handel, nur Protokoll"
    ],
    "zeit": "2026-12-15T05:22:07+00:00"
+  },
+  {
+   "probleme": [
+    "SPY: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "QQQ: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "IWM: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "GLD: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "AAPL: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "MSFT: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "NVDA: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "AMZN: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "GOOGL: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "META: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "AVGO: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "TSLA: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "LLY: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "JPM: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "V: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "MA: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "UNH: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "XOM: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "COST: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "WMT: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "HD: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "PG: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "NFLX: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "ORCL: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "AMD: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "CRM: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "ADBE: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "KO: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "PEP: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "MRK: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "ABBV: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "CAT: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "GE: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "TMO: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "SPY: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "EUNL.DE: Datenstufe C_unzulaessig unzulässig für Ausführung (veraltet: letzter Balken 2026-12-14, erwartet 2026-12-15)",
+    "Pflichtdaten (SPY/Benchmark/EUR-USD) fehlen – kein Handel, nur Protokoll"
+   ],
+   "zeit": "2026-12-16T03:48:31+00:00"
   }
  ],
  "equity": [
