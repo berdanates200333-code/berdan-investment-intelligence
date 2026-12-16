@@ -1,11 +1,11 @@
 {
  "status": "nicht_gestartet",
- "geprueft_utc": "2026-12-15T04:26:40+00:00",
+ "geprueft_utc": "2026-12-16T03:25:26+00:00",
  "alle_erfuellt": false,
  "bedingungen": {
   "universum_ausreichend": {
-   "ok": true,
-   "detail": "34 zugelassene Handelsinstrumente (Minimum 20)"
+   "ok": false,
+   "detail": "0 zugelassene Handelsinstrumente (Minimum 20)"
   },
   "benchmark_festgeschrieben": {
    "ok": false,
