@@ -1,12 +1,16 @@
 {
   "fehler": {
     "sec:alle|kontakt_fehlt": {
-      "folge": 123,
+      "folge": 124,
       "letzte_meldung": "SEC verlangt einen User-Agent mit echter Kontaktadresse: Repository-Variable SEC_USER_AGENT setzen (z. B. 'Vorname Nachname name@domain.de')."
+    },
+    "news_google:MSFT": {
+      "folge": 1,
+      "letzte_meldung": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Microsoft+stock+OR+MSFT+OR+%22Microsoft+earnings%22+OR+Azure+when:2d&hl=en-US&gl=US&ceid=US:en"
     }
   },
-  "letzter_lauf_utc": "2026-12-15T15:40:14+00:00",
-  "letzter_erfolg_utc": "2026-12-15T15:40:14+00:00",
+  "letzter_lauf_utc": "2026-12-16T01:15:29+00:00",
+  "letzter_erfolg_utc": "2026-12-16T01:15:29+00:00",
   "quellenstatus": {
     "sec": "inaktiv (Kontaktangabe fehlt)",
     "unternehmen_mit_daten": [
