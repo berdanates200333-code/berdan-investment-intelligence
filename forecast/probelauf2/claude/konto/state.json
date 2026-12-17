@@ -258,6 +258,13 @@
     "Pflichtdaten (SPY/Benchmark/EUR-USD) fehlen – kein Handel, nur Protokoll"
    ],
    "zeit": "2026-12-16T18:43:35+00:00"
+  },
+  {
+   "probleme": [],
+   "tage": [
+    "2026-12-16"
+   ],
+   "zeit": "2026-12-17T14:57:43+00:00"
   }
  ],
  "equity": [
@@ -444,6 +451,14 @@
    "daten_ok": true,
    "datum": "2026-12-14",
    "positionen": 0
+  },
+  {
+   "aktiv_eur": 10000.0,
+   "bench_eur": 9553.85,
+   "cash_eur": 10000.0,
+   "daten_ok": true,
+   "datum": "2026-12-16",
+   "positionen": 0
   }
  ],
  "failed": [
@@ -455,7 +470,7 @@
   }
  ],
  "kapital_eur": 10000.0,
- "last_date": "2026-12-14",
+ "last_date": "2026-12-16",
  "pause_seit": null,
  "paused": false,
  "peak": 10000.0,
@@ -635,6 +650,14 @@
     "spy_sma100": 755.59
    },
    "datum": "2026-12-14",
+   "grund": "Marktfilter: SPY unter SMA100"
+  },
+  {
+   "daten": {
+    "spy_close": 696.15,
+    "spy_sma100": 754.66
+   },
+   "datum": "2026-12-16",
    "grund": "Marktfilter: SPY unter SMA100"
   }
  ],

@@ -1,5 +1,5 @@
 {
- "lauf_utc": "2026-12-16T18:43:39+00:00",
+ "lauf_utc": "2026-12-17T14:57:54+00:00",
  "status": "gestartet",
  "modus": "solo",
  "konten": {
@@ -8,16 +8,20 @@
    "positionen": [],
    "letzter_tag": "2026-12-07",
    "ausgelassen_heute": [
-    "MSFT",
-    "SPY"
+    "CAT",
+    "GE",
+    "MRK",
+    "NFLX",
+    "PG"
    ],
    "aktiv_eur": 10000.0
   }
  },
  "probleme": [
-  "claude: SPY: Datenstufe B_einquellig unzulässig für Ausführung (keine Zweitquelle)",
-  "claude: MSFT: Datenstufe B_einquellig unzulässig für Ausführung (keine Zweitquelle)",
-  "claude: SPY: Datenstufe B_einquellig unzulässig für Ausführung (keine Zweitquelle)",
-  "claude: Pflichtdaten (SPY/Benchmark/EUR-USD) fehlen – kein Handel, nur Protokoll"
+  "claude: PG: Datenstufe B_einquellig unzulässig für Ausführung (keine Zweitquelle)",
+  "claude: NFLX: Datenstufe B_einquellig unzulässig für Ausführung (keine Zweitquelle)",
+  "claude: MRK: Datenstufe B_einquellig unzulässig für Ausführung (keine Zweitquelle)",
+  "claude: CAT: Datenstufe B_einquellig unzulässig für Ausführung (keine Zweitquelle)",
+  "claude: GE: Datenstufe B_einquellig unzulässig für Ausführung (keine Zweitquelle)"
  ]
 }
