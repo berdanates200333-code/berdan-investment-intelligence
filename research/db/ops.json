@@ -1,12 +1,12 @@
 {
   "fehler": {
     "sec:alle|kontakt_fehlt": {
-      "folge": 126,
+      "folge": 127,
       "letzte_meldung": "SEC verlangt einen User-Agent mit echter Kontaktadresse: Repository-Variable SEC_USER_AGENT setzen (z. B. 'Vorname Nachname name@domain.de')."
     }
   },
-  "letzter_lauf_utc": "2026-12-16T16:00:23+00:00",
-  "letzter_erfolg_utc": "2026-12-16T16:00:23+00:00",
+  "letzter_lauf_utc": "2026-12-17T01:54:21+00:00",
+  "letzter_erfolg_utc": "2026-12-17T01:54:21+00:00",
   "quellenstatus": {
     "sec": "inaktiv (Kontaktangabe fehlt)",
     "unternehmen_mit_daten": [

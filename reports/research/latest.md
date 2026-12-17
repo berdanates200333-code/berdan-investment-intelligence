@@ -1,25 +1,24 @@
-# Research-Monitor – 16.12.2026 16:00 UTC
+# Research-Monitor – 17.12.2026 01:54 UTC
 Regelbasierte Erfassung (Python). Analysen durch Claude stehen in `research/analyses/`.
 Quellen: offizielle Newsrooms ✓ · Google News/Yahoo RSS ✓ · SEC EDGAR: inaktiv (Kontaktangabe fehlt)
 
 ## Überblick
 | Unternehmen | Kurs | Umsatz TTM | Op. Marge | FCF-Marge | Eingepreistes Wachstum | Neue Ereignisse (hoch/mittel/niedrig) |
 |---|---|---|---|---|---|---|
-| [NVDA](../../research/db/companies/NVDA.md) | 119.81 USD | – | – | – | – | 0/3/59 |
-| [AMD](../../research/db/companies/AMD.md) | 436.99 USD | – | – | – | – | 0/0/29 |
-| [MSFT](../../research/db/companies/MSFT.md) | 419.68 USD | – | – | – | – | 0/0/32 |
+| [NVDA](../../research/db/companies/NVDA.md) | 119.22 USD | – | – | – | – | 0/2/52 |
+| [AMD](../../research/db/companies/AMD.md) | 415.79 USD | – | – | – | – | 0/0/31 |
+| [MSFT](../../research/db/companies/MSFT.md) | 422.28 USD | – | – | – | – | 0/0/39 |
 
 ## Neue wichtige Ereignisse
-- **mittel** NVDA 2026-12-16: [Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5) – Sekundärquelle, Stufe A (etabliertes Wirtschaftsmedium); Regel: Schlüsselwörter ['ceo'] in etabliertem Medium
-- **mittel** NVDA 2026-12-16: [Nvidia stocks slide as CEO Huang reportedly admits more affairs](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kV0JLSXRoVmtEc3laS3NWQTlfckxaU0pJSlBUNWVqQkZ2MVBKbUF0ck16SFdqMDgxaDhpczlIT1JrRWtRTlBIbnRFR2QxSmlKeDRQdDlQNXpHRXFhQjNzNVJhS2V2WlE?oc=5) – Sekundärquelle, Stufe A (etabliertes Wirtschaftsmedium); Regel: Schlüsselwörter ['ceo'] in etabliertem Medium
-- **mittel** NVDA 2026-12-16: [How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGNnVGkyNllMc2owdmFnSkd4THJCd1NUYUliQnNlcGFiMDdOVVg2eXlzOENqT1pFVVBlZHA2aUJhaTM2Y19YNm1JTmhpYlFpQ2ZhMVl0U1Y5ZElpWHJPT25DVGxkUlVSUG1fdGt0dmRBRE9hc3Y0dHBTVGk5YVZlVDJ0UjkyNkhhb2EwaTZ1cXhRcHh3TUIyVGhHRkd1RWg0dGtMMXB0Q0wteC1neTVsRkxB?oc=5) – Sekundärquelle, Stufe A (etabliertes Wirtschaftsmedium); Regel: Schlüsselwörter ['ceo'] in etabliertem Medium
+- **mittel** NVDA 2026-12-16: [Letitia James, NY Attorney General, Opens Nvidia Investigation](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5) – Sekundärquelle, Stufe A (etabliertes Wirtschaftsmedium); Regel: Schlüsselwörter ['investigation'] in etabliertem Medium
+- **mittel** NVDA 2026-12-16: [Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5) – Sekundärquelle, Stufe A (etabliertes Wirtschaftsmedium); Regel: Schlüsselwörter ['deal'] in etabliertem Medium
 
 ## Zur KI-Analyse vorgemerkt: 0
 
 ## Nachrichtenabruf (Google News RSS, Yahoo Finance RSS)
-- NVDA: 117 abgerufen, 62 neu, 25 Dubletten verworfen
-- AMD: 86 abgerufen, 29 neu, 15 Dubletten verworfen
-- MSFT: 119 abgerufen, 32 neu, 25 Dubletten verworfen
+- NVDA: 114 abgerufen, 54 neu, 32 Dubletten verworfen
+- AMD: 97 abgerufen, 31 neu, 20 Dubletten verworfen
+- MSFT: 120 abgerufen, 39 neu, 28 Dubletten verworfen
 
 ## Datenfehler (dieser Lauf)
-- `sec:alle|kontakt_fehlt`: SEC verlangt einen User-Agent mit echter Kontaktadresse: Repository-Variable SEC_USER_AGENT setzen (z. B. 'Vorname Nachname name@domain.de'). (seit 126 Läufen)
+- `sec:alle|kontakt_fehlt`: SEC verlangt einen User-Agent mit echter Kontaktadresse: Repository-Variable SEC_USER_AGENT setzen (z. B. 'Vorname Nachname name@domain.de'). (seit 127 Läufen)
