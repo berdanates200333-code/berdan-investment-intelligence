@@ -1,5 +1,5 @@
 # Advanced Micro Devices, Inc. (AMD)
-Stand 2026-12-19T00:52:47+00:00 · Daten: SEC EDGAR (offiziell), Kurs: Yahoo (inoffiziell)
+Stand 2026-12-19T10:48:41+00:00 · Daten: SEC EDGAR (offiziell), Kurs: Yahoo (inoffiziell)
 
 **SEC-Finanzdaten:** nicht aktualisiert (SEC nicht erreichbar)
 
@@ -16,6 +16,8 @@ _Quelle: Kurzfassung (Claude); Abgleich mit 10-K Item 1 im Profil_
 ## Ereignisse (letzte 30 Tage, ohne Insider-Formulare)
 | Datum | Wichtigkeit | Ereignis | Zuverlässigkeit |
 |---|---|---|---|
+| 2026-12-19 | niedrig | [OpenAI’s IPO Plans Are Good News for AMD. Here’s the Number That Matters](https://www.tikr.com/blog/openais-ipo-plans-are-good-news-for-amd-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261219-6gcg5hgw&.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
+| 2026-12-19 | niedrig | [Wells Fargo rethinks AMD, Micron stocks ahead of 2027](https://www.thestreet.com/investing/stocks/wells-fargo-rethinks-amd-micron-stocks-2027?.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-12-18 | niedrig | [AMD stock rises 1.1% as Lux debut as first Genesis Mission system](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXRuMHdGZC1BVDU0WXA3NTgxYTVEWDBncVpOZUQ0QlNEODJkSmRSM2hZVERCVWNuLTAzZ1dYY0UyLVBSVnFpTmVHOGd0TjJyVi1YRVluT2s1V21fSHBEUzR4TlBqaF9tWUotRVI3d1JMZExEVUtibF9GS3QxcjdVckxja3lFOWdmR0dOU2F2bw?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-12-18 | niedrig | [Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom ](https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw&.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-12-18 | niedrig | [Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth](https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html?.tsrc=rss) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
@@ -39,5 +41,3 @@ _Quelle: Kurzfassung (Claude); Abgleich mit 10-K Item 1 im Profil_
 | 2026-12-18 | niedrig | [AMD Stock Pulls Back After 22% Two-Day Surge: What's Going On?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQnFkX2VkdEUtTkxKRXZ5c28wTTZtYnpMZ0dvNlJIdzJDWXk0ZWlqSHdGdE1uZHBVOEl6NWVmeHNFVmlFU2plSEo2Q3c5UloydlV6bmlWY0N3dTdaTHJfTkJiekxlWlJOQ1RZR3dNOGlwdHRUWm5nOU1QUTVhVHktaU9iRlhBQ2dxLUIwVHNsVkhSMFlCM3lPQV9OZi13bUNyUnhmN2hzcnNYcEZiajR6eUNGbnJlSk5xcERN?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
 | 2026-12-18 | niedrig | [What Moved AMD Stock?](https://news.google.com/rss/articles/CBMihwFBVV95cUxNMU85SXJDWUJ6cUNablJBS2hBd0NhQVNuNlYxQlU1Y3d1b2ZsYkpRVDExdEZST3l1RWUxdjNLazFmMkVxQWU2dk96eVRuY3JpOWxrWkMzRFpKa2x0X191SXRjZTUzbUtkaUVuNnNNaFJiVlFDXzI4Y3dYNDlKSHVwaFREdEZCTlE?oc=5) | Sekundärquelle, Stufe B (Fach-/Finanzportal) |
 | 2026-12-18 | niedrig | [Why Advanced Micro Devices (NASDAQ:AMD) Is Retreating Pre-Market as Profit-Taking Follows ](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVlRGZzNxa1QxUkw3c2xFLTZjQUNqMmJvcVVibkhxYkM1WmVqb2pZNDVGczFDQm9tV1BYMUFXb2xNSk1aWnA2cEJhM3BEQVI3WkNTeWpBaHNZdWtGOEpGZnk3cUVvbjZwN0NFc2o1d0w1SDg5X2FjN1lZQ3M1ODZSTjJfQlJkMFhGZVpmdXNjZVFJXzAxNzRmV2Q5bnpyWEV4Q190b0lJUmZ6eDZpZ01adjFkdFJXbUpnR1J3OFpManZFOW1yaUgyZW5TZ3V4RTc4YTNUQU1NUXE?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
-| 2026-12-18 | niedrig | [AMD stock: Wells Fargo names chipmaker a 2027 top pick](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3dhenMwTGhFejB6ZGhWbTk5RGhYTjVtSGdtS09NRlpXYVBHQXdxZ0ZRLURwNDlRMlFIcnFhSTVRRG5rTVhxU1c0emNUaGFuaWNRQXRWX0txZFJuZGlaZ2R2R2UtcTVJd0hjWjFaZFE3YWJUQ3dIS1hIYXlKaVFsRlBJcjFhTjQ0b2hFcGwxQ25DVHd2ZFdrWFlucXFDU19wUzdXMVR5Q2dxVld4aU9sR0lBZG5jTGc?oc=5) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
-| 2026-12-18 | niedrig | [‘A Win for Jensen and NVIDIA,’ Says Dan Ives of the Lutnick Hearing. NVDA Has Jumped 8% in](https://247wallst.com/investing/2026/12/18/a-win-for-jensen-and-nvidia-says-dan-ives-of-the-lutnick-hearing-nvda-has-jumped-8-in-a-week-but-social-capitals-chamath-palihapitiya-warns-of-a-downward-spiral/?.tsrc=rss) | Sekundärquelle, Stufe C (unbekannt/ungeprüft) |
