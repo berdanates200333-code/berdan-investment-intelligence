@@ -2,7 +2,7 @@
   "ticker": "MSFT",
   "name": "Microsoft Corporation",
   "cik": 789019,
-  "stand_utc": "2026-12-21T13:02:56+00:00",
+  "stand_utc": "2026-12-22T02:51:08+00:00",
   "geschaeftsmodell": {
     "text": "Software und Cloud-Dienste: Azure (Cloud-Infrastruktur/KI), Microsoft 365/Office, LinkedIn, Dynamics, Windows, Gaming (Xbox, Activision Blizzard), Suchmaschinenwerbung. Großer Abnehmer von KI-Rechenzentrumshardware; Partnerschaft mit OpenAI.",
     "quelle": "Kurzfassung (Claude); Abgleich mit 10-K Item 1 im Profil"
@@ -15,9 +15,9 @@
   },
   "sec_daten_status": "nicht aktualisiert (SEC nicht erreichbar)",
   "kurs": {
-    "kurs": 452.1499938964844,
-    "vortag": 439.20001220703125,
-    "datum": "2026-12-18",
+    "kurs": 458.760009765625,
+    "vortag": 452.1499938964844,
+    "datum": "2026-12-21",
     "waehrung": "USD",
     "quelle": "Yahoo Finance (inoffiziell, verzögert, ohne Zweitquelle)"
   },
