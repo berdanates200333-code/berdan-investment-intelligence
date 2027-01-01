@@ -1,19 +1,22 @@
-# Claude Market Briefing – 31.12.2026
-Erstellt 31.12.2026 23:51 Uhr (Europe/Berlin) · Regelwerk FT1 v1.2 · Tagesschlusskurse, **keine Echtzeitdaten**.
+# Claude Market Briefing – 01.01.2027
+Erstellt 01.01.2027 23:53 Uhr (Europe/Berlin) · Regelwerk FT1 v1.2 · Tagesschlusskurse, **keine Echtzeitdaten**.
 
 ## Gesamtlage
 | Instrument | Letzter Schluss | Datum | 1 Tag | 1 Monat | Trend Monatsende (12M-SMA) | Datenqualität |
 |---|---|---|---|---|---|---|
-| iShares Core MSCI World UCITS ETF  | 133.38 EUR | 30.12. | +0.5 % | +3.6 % | über SMA (+6.5 %, 2026-11) | ◐ plausibel (anderer Handelsplatz) Yahoo EUNL.F (anderer Handelsplatz): Δ 0.03 % |
-| iShares Core S&P 500 UCITS ETF (Ac | 755.94 EUR | 30.12. | +0.6 % | +3.7 % | über SMA (+7.4 %, 2026-11) | ◐ plausibel (anderer Handelsplatz) Yahoo SXR8.F (anderer Handelsplatz): Δ 0.04 % |
-| Xetra-Gold (physisch hinterlegte I | 106.99 EUR | 30.12. | -0.5 % | -0.4 % | UNTER SMA (-12.0 %, 2026-11) | ◐ plausibel (Proxy, nur Kursbewegung) CoinGecko pax-gold (Proxy): Δ 0.29 % |
-| Bitcoin | 47,124.38 EUR (vorläufig 31.12.: 47,113.98) | 30.12. | +4.3 % | -13.9 % | UNTER SMA (-13.1 %, 2026-11) | ✓ bestätigt CoinGecko: Δ 0.05 % |
-| Ethereum | 1,504.71 EUR (vorläufig 31.12.: 1,525.66) | 30.12. | +4.1 % | -1.5 % | UNTER SMA (-19.4 %, 2026-11) | ✓ bestätigt CoinGecko: Δ 0.06 % |
+| iShares Core MSCI World UCITS ETF  | 133.38 EUR | 30.12. | +0.5 % | +3.6 % | über SMA (+8.8 %, 2026-12) | ◐ plausibel (anderer Handelsplatz) Yahoo EUNL.F (anderer Handelsplatz): Δ 0.03 % |
+| iShares Core S&P 500 UCITS ETF (Ac | 755.94 EUR | 30.12. | +0.6 % | +3.7 % | über SMA (+9.7 %, 2026-12) | ◐ plausibel (anderer Handelsplatz) Yahoo SXR8.F (anderer Handelsplatz): Δ 0.04 % |
+| Xetra-Gold (physisch hinterlegte I | 106.99 EUR | 30.12. | -0.5 % | -0.4 % | UNTER SMA (-11.6 %, 2026-12) | ◐ plausibel (Proxy, nur Kursbewegung) CoinGecko pax-gold (Proxy): Δ 0.29 % |
+| Bitcoin | 46,773.62 EUR (vorläufig 01.01.: 45,157.24) | 31.12. | -0.7 % | -14.8 % | UNTER SMA (-22.9 %, 2026-12) | ✓ bestätigt CoinGecko: Δ 0.01 % |
+| Ethereum | 1,515.03 EUR (vorläufig 01.01.: 1,485.26) | 31.12. | +0.7 % | -1.0 % | UNTER SMA (-16.3 %, 2026-12) | ✓ bestätigt CoinGecko: Δ 0.01 % |
 
 Datenqualität: ✓ bestätigt = unabhängiger Anbieter, gleiches Instrument · ◐ plausibel = anderer Handelsplatz desselben Anbieters oder Proxy-Vergleich der Kursbewegung (kein identischer Zweitkurs) · ⚠ ungeprüft (keine Orders). Endgültige Xetra-Schlusskurse zählen ab dem Folgetag (T+1).
 
 ## Signale (FT1, virtuell)
 Keine neuen Signale. **Keine Handlung erforderlich.**
+- Monatsprüfung 2026-12: WORLD (TREND) unverändert – HALTEN.
+- Monatsprüfung 2026-12: GOLD (TREND) unverändert – HALTEN.
+- Monatsprüfung 2026-12: BTC (TREND) unverändert – HALTEN.
 
 ## Virtuelle Portfolios (Start je 10.000 €)
 | Portfolio | Wert | Rendite | Drawdown vom Hoch |
@@ -22,7 +25,9 @@ Keine neuen Signale. **Keine Handlung erforderlich.**
 | TREND | 9,860.11 € | -1.40 % | -1.7 % |
 
 ## Hinweise
-- Journal: Journal intakt (16 Einträge)
+- Journal: Journal intakt (19 Einträge)
 
 ## Meine mögliche Handlung
 Keine. Alle Signale sind virtuell (Forward-Test). Echtgeld-Orders sind ausgeschlossen.
+
+Wochenbericht: reports/weekly/2026-W53.md
